@@ -112,6 +112,7 @@ section {
 .byline {
     width: 100%;
     text-align: center;
+    /* padding-bottom: 5rem; */
 }
 
 /* Hill Day 2026 */
@@ -327,7 +328,7 @@ h3.red-highlight {
 
     .byline {
         margin-top: 0.1rem;
-		margin-bottom: 0rem;
+	padding-bottom: 0rem;
     }
 
     #hero-inner {
